@@ -124,10 +124,10 @@ Complete restaurant management ecosystem.
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/Aravinth-Mahendran/aravinthkumarv001/output/github-contribution-grid-snake-dark.svg"
-    width="100%"
-    alt="GitHub Contribution Snake"
-  />
+src="https://raw.githubusercontent.com/Aravinth-Mahendran/Aravinth-Mahendran/output/github-contribution-grid-snake-dark.svg"
+width="100%"
+alt="Contribution Snake"
+/>
 </div>
 
 

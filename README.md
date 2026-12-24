@@ -119,15 +119,17 @@ Complete restaurant management ecosystem.
 
 ---
 
+
 ## 🐍 Contribution Activity
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Aravinth-Mahendran/Aravinth-Mahendran/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
-
+  <img
+    src="https://raw.githubusercontent.com/Aravinth-Mahendran/aravinthkumarv001/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
 </div>
 
----
 
 ## 🏆 GitHub Achievements
 

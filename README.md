@@ -57,7 +57,12 @@ I'm a Computer Science Engineering student passionate about software development
 
 ---
 
-## 🚀 Featured Projects
+
+---
+
+# 🚀 Featured Projects
+
+<div align="center">
 
 <table>
 <tr>
@@ -65,45 +70,40 @@ I'm a Computer Science Engineering student passionate about software development
 
 <h3>🐾 PAWFECT PHOTOS</h3>
 
-Personalized stationery and gifting e-commerce platform.
+**Personalized E-commerce Platform**
 
-**Key technologies**
+A platform for personalized stationery, photo prints and gifting products.
 
-- React
-- Node.js
-- Express
-- MongoDB
-- Cloudinary
-- Razorpay
+**Tech Stack**
 
-**Focus:** E-commerce, personalization and order management.
+`React` `Node.js` `Express` `MongoDB` `Cloudinary`
 
 </td>
-
 <td width="50%" valign="top">
 
 <h3>🍽️ RESTRO</h3>
 
-Complete restaurant management ecosystem.
+**Restaurant Management System**
 
-**Key technologies**
+An integrated restaurant management ecosystem with POS, kitchen, reservations, inventory and AI.
 
-- React
-- Node.js
-- Express
-- MongoDB
-- Socket.IO
-- Gemini AI
+**Tech Stack**
 
-**Focus:** POS, reservations, inventory, kitchen and restaurant operations.
+`React` `Node.js` `MongoDB` `Socket.IO` `Gemini AI`
 
 </td>
 </tr>
 </table>
 
+<a href="https://github.com/Aravinth-Mahendran?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
+
 ---
 
-## 📊 GitHub Analytics
+# 📊 Developer Dashboard
 
 <div align="center">
 
@@ -113,37 +113,52 @@ Complete restaurant management ecosystem.
 
 <br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=Aravinth-Mahendran&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Aravinth-Mahendran&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-
-## 🐍 Contribution Activity
+# 🐍 Contribution Activity
 
 <div align="center">
-  <img
-src="https://raw.githubusercontent.com/Aravinth-Mahendran/Aravinth-Mahendran/output/github-contribution-grid-snake-dark.svg"
-width="100%"
-alt="Contribution Snake"
-/>
+
+<img src="https://raw.githubusercontent.com/Aravinth-Mahendran/Aravinth-Mahendran/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
 </div>
 
+---
 
-## 🤝 Connect With Me
+# 🛠️ Technology Arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,python,java,git,github,vscode,tailwind&perline=7"/>
+
+</div>
+
+---
+
+# 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/Aravinth-Mahendran">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+<a href="mailto:aravinthkumarv001@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**💡 Code. Create. Innovate. Repeat.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer"/>
 
 </div>
 
----
-
-<div align="center">
 
 ### 💡 Code. Create. Innovate. Repeat.
 

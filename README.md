@@ -243,29 +243,25 @@ An integrated restaurant management platform for streamlining restaurant operati
 
 ---
 
-<!-- 3D CONTRIBUTION -->
 
-<h2 id="contribution-universe">🌌 3D Contribution Universe</h2>
+## 🌌 3D Contribution Universe
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
+<img src="https://raw.githubusercontent.com/Aravinth-Mahendran/Aravinth-Mahendran/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
 
 </div>
 
 ---
 
-<!-- SPACE SHOOTER -->
-
-<h2>👾 Contribution Space Shooter</h2>
+## 👾 Contribution Space Shooter
 
 <div align="center">
 
-<img src="./game.gif" width="100%" alt="GitHub contribution space shooter"/>
+<img src="https://raw.githubusercontent.com/Aravinth-Mahendran/Aravinth-Mahendran/main/game.gif" width="100%" alt="GitHub contribution space shooter"/>
 
 </div>
 
----
 
 <!-- SNAKE -->
 
